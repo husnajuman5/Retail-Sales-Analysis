@@ -2,7 +2,8 @@
 Which products, regions and discounts make or lose money in a retail superstore?
 
 **Tools:** SQL (SQLite), Python (Pandas, Matplotlib), Excel
-**Data:** [Superstore Dataset](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final), 9,994 order lines, 2014-2017. One duplicate line removed.
+
+**Data:** [Superstore Dataset](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final), 9,994 rows (2014-2017). One duplicate row was removed, leaving 9,993 order lines.
 
 ## Findings
 - Sales of $2.30M produced $286K profit (12.5% margin).
